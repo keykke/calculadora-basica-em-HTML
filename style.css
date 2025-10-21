@@ -1,0 +1,14 @@
+#numero1{
+    margin: 3px;
+    padding: 5px;
+}
+#numero2{
+    margin: 3px;
+    padding: 5px;
+}
+#operaçao{
+    padding: 5px;
+    text-align: center;
+    font-size: 13px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
